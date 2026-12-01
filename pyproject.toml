@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-treasurer"
+version = "0.1.0"
+description = "Small, auditable idle-cash manager for startups: reserve, after-tax yield ranking, and a laddered plan for high-yield savings, T-bills and CDs"
+authors = [{name = "Diana Kwon"}]
+license = {text = "MIT"}
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
