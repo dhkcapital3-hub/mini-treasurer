@@ -1,0 +1,8 @@
+name,type,yield_pct,term_days,minimum,state_tax_exempt
+High-yield savings,savings,4.10,0,0,false
+Money market fund,money market,4.25,0,0,false
+3-month T-bill,treasury,4.05,91,100,true
+6-month T-bill,treasury,3.95,182,100,true
+6-month CD,cd,4.40,182,500,false
+Jumbo 6-month CD,cd,4.60,182,50000,false
+1-year Treasury note,treasury,3.80,365,100,true
