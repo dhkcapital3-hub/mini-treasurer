@@ -48,6 +48,12 @@ funds, and CDs. A stale yield is worse than no yield at all.
 ## Install
 
 ```bash
+pip install mini-treasurer
+```
+
+Or from source:
+
+```bash
 git clone https://github.com/dhkcapital3-hub/mini-treasurer.git
 cd mini-treasurer
 pip install -e ".[dev]"

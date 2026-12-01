@@ -6,9 +6,31 @@ build-backend = "setuptools.build_meta"
 name = "mini-treasurer"
 version = "0.1.0"
 description = "Small, auditable idle-cash manager for startups: reserve, after-tax yield ranking, and a laddered plan for high-yield savings, T-bills and CDs"
-authors = [{name = "Diana Kwon"}]
+readme = "README.md"
+authors = [{name = "Diana Kwon", email = "godiana1101@gmail.com"}]
 license = {text = "MIT"}
 requires-python = ">=3.10"
+keywords = ["finance", "fp-and-a", "cfo", "startup-finance", "python"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Office/Business :: Financial",
+]
+
+[project.urls]
+Homepage = "https://github.com/dhkcapital3-hub/mini-treasurer"
+Source = "https://github.com/dhkcapital3-hub/mini-treasurer"
+"Bug Tracker" = "https://github.com/dhkcapital3-hub/mini-treasurer/issues"
+
+[project.scripts]
+mini-treasurer = "mini_treasurer.cli:main"
 
 [project.optional-dependencies]
 dev = ["pytest"]
